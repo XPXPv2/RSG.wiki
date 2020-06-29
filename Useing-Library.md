@@ -1,0 +1,1 @@
+If for some reason you feel the need to use the underlying core of both applications when compiling cmake automatically compiles a static library which you can use.
